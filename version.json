@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.0.3",
-  "latest_build": 4,
-  "download_url": "https://github.com/mustafaalfahd-max/dawair-updates/releases/download/v1.0.3/dawair-visits-1.0.3.apk",
+  "latest_version": "1.0.4",
+  "latest_build": 5,
+  "download_url": "https://github.com/mustafaalfahd-max/dawair-updates/releases/download/v1.0.4/dawair-visits-1.0.4.apk",
   "mandatory": false,
-  "notes": "تحسين وضوح ألوان الأزرار، وإضافة مشروع من الزيارة، ورفع الأزرار السفلية."
+  "notes": "رفع أزرار الحفظ فوق شريط تنقّل الهاتف."
 }
